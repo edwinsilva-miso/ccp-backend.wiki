@@ -1,10 +1,10 @@
-# QR-I006 - Control de acceso a recursos
+# QR-I006 - Actualización de inventario en tiempo real
 
 ## Descripción
 
-**Escenario de Calidad**: Control de accesos a recursos
+**Escenario de Calidad**: Actualización de inventario en tiempo real
 
-**Requisito asociado**: Detección temprana de operaciones sospechosas.
+**Requisito asociado**: Actualización de inventario en tiempo real durante una compra de un producto.
 
 ## Atributo de calidad
 
@@ -14,7 +14,7 @@
 
 [QR-S006 - Control de acceso a recursos](https://uniandes-team-nori71ka.atlassian.net/browse/CCPA-40)
 
-Como director de seguridad, cuando un usuario con rol diferente a **CLIENTE** o **VENDEDOR** intenta realizar una compra mientras el sistema esté en operación normal, quiero que se invalide la acción y no se ejecute ninguna compra.
+Como comprador, cuando realizo una compra de un producto con un número de stock disponible, quiero que se actualice el inventario en tiempo real sin afectar la operación normal ni las transacciones en curso.
 
 ## Resultados
 
