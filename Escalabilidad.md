@@ -1,4 +1,4 @@
-# Escenario de Calidad: Latencia general de los componentes del sistema
+# Escenario de Calidad: Escalabilidad de la aplicacion web
 
 ## Historia de Arquitectura
 
