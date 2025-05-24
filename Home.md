@@ -8,6 +8,7 @@ En esta página se realizará la documentación de los resultados expuestos para
 
 * [QR-S006 - Control de acceso a recursos](Control-de-acceso-a-recursos)
 * [QR-I006 - Actualización de inventario en tiempo real](Actualización-de-inventario-en-tiempo-real)
+* [QR-C001 - Modificar un producto por el rol Director](https://github.com/edwinsilva-miso/ccp-backend/wiki/QR‐C001-‐-Actualización-de-productos-por-el-rol-Director)
 
 ## Arquitectura de referencia
 
