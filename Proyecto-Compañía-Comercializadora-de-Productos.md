@@ -9,7 +9,7 @@ En esta página se realizará la documentación de los resultados expuestos para
 
 ## Arquitectura de referencia
 
-(Documento de arquitectura CCP)[https://uniandes-my.sharepoint.com/:b:/g/personal/ea_silval1_uniandes_edu_co/EYEgXScVIONAjoUsobZzzMUB5vOFBg7DEcP9UvksmZJEYg?e=u1VgPu]
+[Documento de arquitectura CCP](https://uniandes-my.sharepoint.com/:b:/g/personal/ea_silval1_uniandes_edu_co/EYEgXScVIONAjoUsobZzzMUB5vOFBg7DEcP9UvksmZJEYg?e=u1VgPu)
 
 ### Modelo de contexto
 
