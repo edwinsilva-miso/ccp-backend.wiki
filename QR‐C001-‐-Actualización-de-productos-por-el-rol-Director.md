@@ -1,4 +1,4 @@
-# QR-S006 - Control de acceso a recursos
+# QR-C001 - Actualización de productos por el rol Director
 
 ## Descripción
 
@@ -49,24 +49,23 @@ El sistema solo permite que un usuario de rol DIRECTOR puedad modificar los prod
 
 ## Análisis de resultados.
 
-### Caso 1: Compra realizada por cliente
+### ESCENARIO 1 - Edición de producto por un rol DIRECTOR
 
-- 100% de la transacción completada
-- Transacción: Exitosa
-- Tiempo de realización: 286 milisegundos
+- Incio de sesión de rol Director y creación de token con información encriptada.
+- Visualización exitosa de un producto previamente creado.
+- Edición exitosa del producto.
+- Tiempo de realización: 302 milisegundos
 
-La realización de la compra fue EXITOSA para el rol CLIENTE, el cual está autorizado para realizar dicha compra, y la respuesta se produjo en menos de 1 segundo.
+Para el rol DIRECTITVO el flujo completo de edición de un producto fue verificada, desde obtener la información de este como la edición del producto mismo, por lo cual de puede decidir que este escenario ha sido probado.
 
-Resultado: Aprobado.
+### ESCENARIO 2: Edición de producto por un rol CLIENTE
 
-### Caso 2: Compra realizada por rol diferente a CLIENTE/VENDEDOR
+- Incio de sesión de rol Director y creación de token con información encriptada.
+- Visualización exitosa de un producto previamente creado.
+- La edición no se puede realizar porque el metodo no está permitido para este tipo de rol
+- Tiempo de realización: 46 milisegundos
 
-- 0% de la transacción completada
-- 100% de la transacción denegada
-- Transacción: Inválida
-- Tiempo de realización: 93 milisegundos
-
-La realización de la compra fue **INVÁLIDA** para el rol DIRECTIVO, el cual no está autorizado para realizar dicha compra, y la respuesta se produjo en menos de 1 segundo.
+Al no permitir realizar este tipo de petición se puede comprobar que la información está protegida ante el acceso de datos no autorizados, ya sea accidental o deliberadamente.
 
 Resultado: Aprobado.
 
