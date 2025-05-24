@@ -2,9 +2,9 @@
 
 ## Descripción
 
-*Escenario de Calidad: Actualización de inventario en tiempo real*
+**Escenario de Calidad**: Actualización de inventario en tiempo real
 
-*Requisito asociado*: Actualización de inventario en tiempo real durante una compra de un producto.
+**Requisito asociado**: Actualización de inventario en tiempo real durante una compra de un producto.
 
 ## Atributo de calidad
 
