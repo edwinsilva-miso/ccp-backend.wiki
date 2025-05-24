@@ -1,3 +1,6 @@
+## Atributo de Calidad
+QR‐007 ‐ Disponibilidad de los servicios
+
 ## Description
 CPP Commerce es un servicio web diseñado para ofrecer funcionalidades de comercio electrónico de forma eficiente y confiable. Como parte del monitoreo continuo del sistema, se ha evaluado su disponibilidad mediante pruebas directas al endpoint de salud (/health) que reporta el estado del sistema.
 
