@@ -5,9 +5,9 @@ QR‐007 ‐ Disponibilidad de los servicios
 CPP Commerce es un servicio web diseñado para ofrecer funcionalidades de comercio electrónico de forma eficiente y confiable. Como parte del monitoreo continuo del sistema, se ha evaluado su disponibilidad mediante pruebas directas al endpoint de salud (/health) que reporta el estado del sistema.
 
 ## Endpoint monitoreado
-• URL: https://api.misw4502-ccp.com/health
-• Método: GET
-• Propósito: Verifica si el servicio está activo y funcionando correctamente (Health Check).
+* URL: https://api.misw4502-ccp.com/health
+* Método: GET
+* Propósito: Verifica si el servicio está activo y funcionando correctamente (Health Check).
 
 ## Pruebas Realizas
 | Intento | Hora de Ejecución   | Tiempo de Respuesta | Código HTTP | Estado del Servicio | Observaciones                      |
@@ -33,12 +33,12 @@ CPP Commerce es un servicio web diseñado para ofrecer funcionalidades de comerc
 | 19      | 2025-05-24 10:18:19 | 94 ms               | 200 OK      | Healthy              | Estabilidad confirmada             |
 | 20      | 2025-05-24 10:19:20 | 92 ms               | 200 OK      | Healthy              | Muestra final consistente          |
 
-• Promedio de tiempo de respuesta: 93.2 ms
-• Mínimo: 91 ms
-• Máximo: 96 ms
-• Desviación estimada: ±1.4 ms
-• Total de respuestas correctas: 20/20
-• Errores detectados: 0
+* Promedio de tiempo de respuesta: 93.2 ms
+* Mínimo: 91 ms
+* Máximo: 96 ms
+* Desviación estimada: ±1.4 ms
+* Total de respuestas correctas: 20/20
+* Errores detectados: 0
 
 Las pruebas evidencian un sistema altamente disponible, con un endpoint de salud que responde de forma rápida y estable. Esto refuerza la confianza en la arquitectura y el despliegue actual de CPP Commerce.
 
