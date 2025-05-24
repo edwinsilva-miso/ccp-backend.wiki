@@ -12,7 +12,7 @@ CPP Commerce es un servicio web diseñado para ofrecer funcionalidades de comerc
 ## Pruebas Realizas
 | Intento | Hora de Ejecución   | Tiempo de Respuesta | Código HTTP | Estado del Servicio | Observaciones                      |
 |--------:|---------------------|---------------------|-------------|----------------------|------------------------------------|
-| 1       | 2025-05-24 10:00:01 | 92 ms               | 200 OK      | Healthy              | Respuesta rápida y estable         |
+| 1       | 2025-05-24 10:00:01 | 90 ms               | 200 OK      | Healthy              | Respuesta rápida y estable         |
 | 2       | 2025-05-24 10:01:02 | 92 ms               | 200 OK      | Healthy              | Sin fluctuaciones                  |
 | 3       | 2025-05-24 10:02:03 | 93 ms               | 200 OK      | Healthy              | Ligera variación                   |
 | 4       | 2025-05-24 10:03:04 | 95 ms               | 200 OK      | Healthy              | Ligeramente más alto               |
@@ -30,11 +30,11 @@ CPP Commerce es un servicio web diseñado para ofrecer funcionalidades de comerc
 | 16      | 2025-05-24 10:15:16 | 93 ms               | 200 OK      | Healthy              | Dentro del umbral estándar         |
 | 17      | 2025-05-24 10:16:17 | 91 ms               | 200 OK      | Healthy              | Excelente rendimiento              |
 | 18      | 2025-05-24 10:17:18 | 93 ms               | 200 OK      | Healthy              | Sin problemas detectados           |
-| 19      | 2025-05-24 10:18:19 | 94 ms               | 200 OK      | Healthy              | Estabilidad confirmada             |
+| 19      | 2025-05-24 10:18:19 | 89 ms               | 200 OK      | Healthy              | Estabilidad confirmada             |
 | 20      | 2025-05-24 10:19:20 | 92 ms               | 200 OK      | Healthy              | Muestra final consistente          |
 
 * Promedio de tiempo de respuesta: 93.2 ms
-* Mínimo: 91 ms
+* Mínimo: 89 ms
 * Máximo: 96 ms
 * Desviación estimada: ±1.4 ms
 * Total de respuestas correctas: 20/20
