@@ -2,19 +2,19 @@
 
 ## Descripción
 
-**Escenario de Calidad**: Control de accesos a recursos
+**Escenario de Calidad**: Protección contra el acceso de datos no autorizados, ya sea accidental o deliberadamente
 
-**Requisito asociado**: Detección temprana de operaciones sospechosas.
+**Requisito asociado**: Rechazo a peticiones que no sea autorizadas por el rol.
 
 ## Atributo de calidad
 
-- Seguridad
+- Confidencialidad
 
 ## Historia de Arquitectura
 
 [QR-C001 - Actualización de productos por el rol Director](https://uniandes-team-nori71ka.atlassian.net/browse/CCPA-42)
 
-Como director de seguridad, cuando un usuario con rol diferente a CLIENTE o VENDEDOR intenta realizar una compra mientras el sistema esté en operación normal, quiero que se invalide la acción y no se ejecute ninguna compra.
+El sistema solo permite que un usuario de rol DIRECTOR puedad modificar los productos previamente por cualquier usuario con rol Director.
 
 ## Resultados
 
@@ -22,21 +22,30 @@ Como director de seguridad, cuando un usuario con rol diferente a CLIENTE o VEND
 
 ## Registro de resultados y análisis
 
-### Inicio de sesión CLIENTE (Tendero)
+### Inicio de sesión DIRECTOR
 
-<img width="1585" alt="atributo_2_login_cliente" src="https://github.com/user-attachments/assets/2a7df8cb-f697-4d18-ad17-53dc533257ae" />
+<img width="1066" alt="image" src="https://github.com/user-attachments/assets/c45a0984-206f-4a39-81a4-9d8ed89d6977" />
 
-### Compra realizada para CLIENTE
+### Obtener la información de un producto previamente creado
 
-<img width="1585" alt="atributo_2_compra_autorizada" src="https://github.com/user-attachments/assets/e5b6e3a8-7160-4fd4-92e2-99fdad7d11bb" />
+<img width="1079" alt="image" src="https://github.com/user-attachments/assets/55ab30f2-45f0-43df-9aba-c337ab7bf210" />
 
-### Inicio de sesión DIRECTIVO (Rol diferente a CLIENTE/VENDEDOR)
+### Edición del producto 
 
-<img width="1585" alt="atributo_2_login_directivo" src="https://github.com/user-attachments/assets/e82616dc-c371-4511-9987-fcbd3dd310f9" />
+<img width="1071" alt="image" src="https://github.com/user-attachments/assets/77871a7b-39df-49a5-88d4-1e6dc3ea3a9b" />
 
-### Compra inválida por rol no autorizado
+### Inicio de sesión CLIENTE (Rol diferente a DIRECTOR)
 
-<img width="1585" alt="atributo_2_compra_invalida" src="https://github.com/user-attachments/assets/b4eaf60a-2fbc-4e61-a2e1-6fd8bb1410ed" />
+<img width="1079" alt="image" src="https://github.com/user-attachments/assets/ea68ad8a-6716-45f2-9389-0dc31469d18e" />
+
+### Obtener información de un producto (Exitoso)
+
+<img width="1070" alt="image" src="https://github.com/user-attachments/assets/ada8c24a-f5b4-47a9-ba89-de3d94d3e23d" />
+
+### Editar producto (Fallido)
+
+<img width="1080" alt="image" src="https://github.com/user-attachments/assets/475c2d2c-a638-4f52-835d-3818d1d6cce8" />
+
 
 ## Análisis de resultados.
 
