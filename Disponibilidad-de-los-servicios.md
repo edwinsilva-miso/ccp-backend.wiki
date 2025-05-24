@@ -57,4 +57,5 @@ Las pruebas evidencian un sistema altamente disponible, con un endpoint de salud
 <img width="1728" alt="Screenshot 2025-05-24 at 8 08 51 AM" src="https://github.com/user-attachments/assets/4ad1cdbe-a51a-4b31-8ccf-c35f9f01adc1" />
 
 #### Prueba 5
-<img width="1728" alt="Screenshot 2025-05-24 at 8 08 49 AM" src="https://github.com/user-attachments/assets/7e83579c-4768-4c6a-a4de-be6290c416e5" />
+<img width="1728" alt="Screenshot 2025-05-24 at 8 41 33 AM" src="https://github.com/user-attachments/assets/ee43e838-4dba-4306-a79b-1a8e8530f3a9" />
+
